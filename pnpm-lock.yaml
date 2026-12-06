@@ -84,7 +84,7 @@ importers:
         version: 10.0.1(eslint@10.16.0)
       '@intlify/eslint-plugin-vue-i18n':
         specifier: ^4.5.1
-        version: 4.5.1(eslint@10.16.0)(jsonc-eslint-parser@3.3.0)(supports-color@8.1.1)(vue-eslint-parser@10.4.2)(yaml-eslint-parser@2.1.0)
+        version: 4.5.1(eslint@10.16.0)(jsonc-eslint-parser@3.3.0)(supports-color@8.1.1)(vue-eslint-parser@10.5.1)(yaml-eslint-parser@2.1.0)
       '@magda/tree-kill':
         specifier: 1.2.3
         version: 1.2.3
@@ -110,8 +110,8 @@ importers:
         specifier: ^4.18.1
         version: 4.18.1(@typescript-eslint/utils@8.74.0)(eslint@10.16.0)(supports-color@8.1.1)
       eslint-plugin-jsdoc:
-        specifier: ^65.6.2
-        version: 65.6.2(eslint@10.16.0)(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: ^65.6.3
+        version: 65.6.3(eslint@10.16.0)(supports-color@8.1.1)(typescript@6.0.3)
       eslint-plugin-jsonc:
         specifier: ^3.4.2
         version: 3.4.2(eslint@10.16.0)
@@ -126,16 +126,16 @@ importers:
         version: 80.0.0(eslint@10.16.0)(typescript@6.0.3)
       eslint-plugin-vue:
         specifier: ^10.13.0
-        version: 10.13.0(@stylistic/eslint-plugin@6.0.1)(eslint@10.16.0)(vue-eslint-parser@10.4.2)
+        version: 10.13.0(@stylistic/eslint-plugin@6.0.1)(eslint@10.16.0)(vue-eslint-parser@10.5.1)
       eslint-plugin-vuejs-accessibility:
         specifier: ^2.6.3
-        version: 2.6.3(eslint@10.16.0)(globals@17.14.0)(supports-color@8.1.1)
+        version: 2.6.3(eslint@10.16.0)(globals@17.15.0)(supports-color@8.1.1)
       eslint-plugin-yml:
         specifier: ^3.10.1
         version: 3.10.1(eslint@10.16.0)
       globals:
-        specifier: ^17.14.0
-        version: 17.14.0
+        specifier: ^17.15.0
+        version: 17.15.0
       html-webpack-plugin:
         specifier: ^5.6.8
         version: 5.6.8(webpack@5.113.0)
@@ -182,8 +182,8 @@ importers:
         specifier: ^5.51.4
         version: 5.51.4
       vue-eslint-parser:
-        specifier: ^10.4.2
-        version: 10.4.2(eslint@10.16.0)(supports-color@8.1.1)
+        specifier: ^10.5.1
+        version: 10.5.1(eslint@10.16.0)(supports-color@8.1.1)
       vue-loader:
         specifier: ^17.4.2
         version: 17.4.2(@vue/compiler-sfc@3.5.46)(vue@3.5.46)(webpack@5.113.0)
@@ -2068,8 +2068,8 @@ packages:
       eslint-import-resolver-node:
         optional: true
 
-  eslint-plugin-jsdoc@65.6.2:
-    resolution: {integrity: sha512-4BMOtuBVn4s5iTtGzsdpM38YPst1M+SYByvrUXqKtBEsm0q/9WTjtgmXXlK4E6MNYUKQHoHTGMqgN8k3QYb8kg==}
+  eslint-plugin-jsdoc@65.6.3:
+    resolution: {integrity: sha512-BiAoLdbApJdXcPInJKwFM/eHng4+OpQ3fGzXME0pJihMWBYfX9HGa2N0YM9thjmckaMxCoS+/0EE9rpfWAN7vA==}
     engines: {node: ^22.22.2 || >=24.15.0}
     peerDependencies:
       eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -2386,8 +2386,8 @@ packages:
     resolution: {integrity: sha512-7ACyT3wmyp3I61S4fG682L0VA2RGD9otkqGJIwNUMF1SWUombIIk+af1unuDYgMm082aHYwD+mzJvv9Iu8dsgg==}
     engines: {node: '>=18'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -4057,8 +4057,8 @@ packages:
     resolution: {integrity: sha512-zj/ob3UsvJGN0whEAKFp53REA5X66hvffVqoCtVQAakJKnKlH+/PcOfMoFwIG/o4rElqLv/ycAFlx8ZlXUorCg==}
     engines: {node: '>=18.12.0'}
 
-  vue-eslint-parser@10.4.2:
-    resolution: {integrity: sha512-WMpzulb50kb6snghzoGzS++62wcOszAk/piYcnvzdStM8Wni/BmogYltpoOFv2eK9hDbXxvwFQgnwZGpAoUfpA==}
+  vue-eslint-parser@10.5.1:
+    resolution: {integrity: sha512-+6J6+BESWcaJTaYFT5lT8a+PGlhGxlAqWflxz2pkitiZqH6gPd+WmpSjM2gRe86r/EZ841yxOjHbdtvO7exRlw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -4505,7 +4505,7 @@ snapshots:
       '@es-joy/estraverse': 7.1.1
       '@es-joy/esutils': 3.0.0
       '@es-joy/jsdoccomment': 1.2.4
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
       esprima: 4.0.1
       optionator: 0.9.4
     optionalDependencies:
@@ -4515,7 +4515,7 @@ snapshots:
 
   '@es-joy/esutils@3.0.0':
     dependencies:
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
 
   '@es-joy/jsdoccomment@1.2.4':
     dependencies:
@@ -4651,7 +4651,7 @@ snapshots:
       '@intlify/core-base': 11.4.24
       '@intlify/shared': 11.4.24
 
-  '@intlify/eslint-plugin-vue-i18n@4.5.1(eslint@10.16.0)(jsonc-eslint-parser@3.3.0)(supports-color@8.1.1)(vue-eslint-parser@10.4.2)(yaml-eslint-parser@2.1.0)':
+  '@intlify/eslint-plugin-vue-i18n@4.5.1(eslint@10.16.0)(jsonc-eslint-parser@3.3.0)(supports-color@8.1.1)(vue-eslint-parser@10.5.1)(yaml-eslint-parser@2.1.0)':
     dependencies:
       '@eslint/eslintrc': 3.3.5(supports-color@8.1.1)
       '@intlify/core-base': 11.4.16
@@ -4660,7 +4660,7 @@ snapshots:
       eslint: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-compat-utils: 0.6.5(eslint@10.16.0)
       glob: 10.5.0
-      globals: 17.14.0
+      globals: 17.15.0
       ignore: 7.0.5
       import-fresh: 4.0.0
       is-language-code: 3.1.0
@@ -4670,7 +4670,7 @@ snapshots:
       parse5: 7.3.0
       semver: 7.8.2
       synckit: 0.11.13
-      vue-eslint-parser: 10.4.2(eslint@10.16.0)(supports-color@8.1.1)
+      vue-eslint-parser: 10.5.1(eslint@10.16.0)(supports-color@8.1.1)
       yaml-eslint-parser: 2.1.0
     transitivePeerDependencies:
       - supports-color
@@ -6368,7 +6368,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-jsdoc@65.6.2(eslint@10.16.0)(supports-color@8.1.1)(typescript@6.0.3):
+  eslint-plugin-jsdoc@65.6.3(eslint@10.16.0)(supports-color@8.1.1)(typescript@6.0.3):
     dependencies:
       '@es-joy/escodegen': 5.0.1
       '@es-joy/jsdoccomment': 1.2.4
@@ -6441,7 +6441,7 @@ snapshots:
       entities: 8.1.0
       eslint: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
       find-up-simple: 1.0.1
-      globals: 17.14.0
+      globals: 17.15.0
       identifier-regex: 1.1.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
@@ -6456,7 +6456,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  eslint-plugin-vue@10.13.0(@stylistic/eslint-plugin@6.0.1)(eslint@10.16.0)(vue-eslint-parser@10.4.2):
+  eslint-plugin-vue@10.13.0(@stylistic/eslint-plugin@6.0.1)(eslint@10.16.0)(vue-eslint-parser@10.5.1):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0)
       eslint: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -6464,17 +6464,17 @@ snapshots:
       nth-check: 2.1.1
       postcss-selector-parser: 7.2.1
       semver: 7.8.6
-      vue-eslint-parser: 10.4.2(eslint@10.16.0)(supports-color@8.1.1)
+      vue-eslint-parser: 10.5.1(eslint@10.16.0)(supports-color@8.1.1)
       xml-name-validator: 5.0.0
     optionalDependencies:
       '@stylistic/eslint-plugin': 6.0.1(eslint@10.16.0)
 
-  eslint-plugin-vuejs-accessibility@2.6.3(eslint@10.16.0)(globals@17.14.0)(supports-color@8.1.1):
+  eslint-plugin-vuejs-accessibility@2.6.3(eslint@10.16.0)(globals@17.15.0)(supports-color@8.1.1):
     dependencies:
       aria-query: 5.3.2
       eslint: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
-      globals: 17.14.0
-      vue-eslint-parser: 10.4.2(eslint@10.16.0)(supports-color@8.1.1)
+      globals: 17.15.0
+      vue-eslint-parser: 10.5.1(eslint@10.16.0)(supports-color@8.1.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -6803,7 +6803,7 @@ snapshots:
 
   globals@15.15.0: {}
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   globalthis@1.0.4:
     dependencies:
@@ -8368,7 +8368,7 @@ snapshots:
 
   verkit@0.3.2: {}
 
-  vue-eslint-parser@10.4.2(eslint@10.16.0)(supports-color@8.1.1):
+  vue-eslint-parser@10.5.1(eslint@10.16.0)(supports-color@8.1.1):
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       eslint: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
