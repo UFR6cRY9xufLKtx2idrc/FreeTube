@@ -30,6 +30,7 @@ jobs:
   build:
     name: Build
 
+    cache-mode: write
     permissions:
       actions: write
       contents: write
