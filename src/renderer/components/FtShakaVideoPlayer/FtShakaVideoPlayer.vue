@@ -766,7 +766,7 @@ function getPlayerConfig(format, useAutoQuality = false) {
     // - `smooth`: without dropping frames
     // - `powerEfficient` the spec is quite vague but in Chromium it should prioritise hardware decoding when available
     // https://developer.mozilla.org/en-US/docs/Web/API/MediaCapabilities/decodingInfo
-    preferredDecodingAttributes: format === 'dash' ? ['smooth', 'powerEfficient'] : [],
+    preferredDecodingAttributes: format === 'dash' ? ['smooth'] : [],
 
     // Electron doesn't like YouTube's vp9 VR video streams and throws:
     // "CHUNK_DEMUXER_ERROR_APPEND_FAILED: Projection element is incomplete; ProjectionPoseYaw required."
